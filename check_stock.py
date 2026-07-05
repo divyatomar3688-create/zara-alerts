@@ -30,6 +30,11 @@ PRODUCTS = [
         "url": "https://www.zara.com/in/en/polka-dot-stand-collar-top-p03067053.html",
         "size": "L",
     },
+    {
+        "name": "SOFT KNIT JUMPER",
+        "url": "https://www.zara.com/in/en/soft-knit-jumper-p02142161.html?v1=495675018",
+        "size": "S",
+    },
 ]
 
 
